@@ -1,0 +1,15 @@
+uv init
+virtual enviormnet create karna : is se ap jo bhi package install karin gy wo isi virtual enviormnet me hi install hoga globally nahi 
+uv venv .venv
+then enter
+.venv\Scripts\activate
+Then Enter
+Openai agents sdk install karny k liye ye cmd use karin
+uv add openai-agents
+Then Enter 
+
+uv run filename.py
+
+GOOGLE AI STUDIO: yahan se api key generate karni hai .
+Model ka naam copy karna jis k agy flash likha ho.
+gemimi openai compatible API
